@@ -7,6 +7,8 @@ console.log(a+b , a-b , a*b , a/b , a%b);
 // o/p= 13, 7, 30, 3.3333333333333335, 1
 
 
+
+
 // b.Write: let x = 5; x = x + 3;
 // Now rewrite the same using +=.
 // Do the same for -=, *=, /=.
