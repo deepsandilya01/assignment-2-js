@@ -6,7 +6,9 @@ let country = prompt("Enter your country:").toLowerCase();
 
 if (age >= 18 && country === "india") {
   console.log("Eligible for Vote");
-} else {
+} 
+
+else {
   console.log("Not Eligible");
 }
 
