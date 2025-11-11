@@ -77,7 +77,7 @@ console.log(n); //false
 // 2.Variable Hoisting in JavaScript
 // a.Predict output of:
 // console.log(a);
-// var a = 10
+var z = 10
 // o/p= undefined
 
 
